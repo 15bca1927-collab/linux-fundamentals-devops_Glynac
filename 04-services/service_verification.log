@@ -1,0 +1,8 @@
+Dec 11 15:17:53 fedora systemd[1]: Started health-heartbeat.service - Demo Heartbeat Service for Linux Fundamentals.
+Dec 11 15:17:53 fedora health-heartbeat.sh[13781]: heartbeat ok from fedora at2026-12-11T09:47:53Z
+Dec 11 15:18:03 fedora health-heartbeat.sh[13781]: heartbeat ok from fedora at2026-12-11T09:48:03Z
+Dec 11 15:18:04 fedora systemd[1]: health-heartbeat.service: Main process exited, code=killed, status=9/KILL
+Dec 11 15:18:04 fedora systemd[1]: health-heartbeat.service: Failed with result 'signal'.
+Dec 11 15:18:07 fedora systemd[1]: health-heartbeat.service: Scheduled restart job, restart counter is at 4.
+Dec 11 15:18:07 fedora systemd[1]: Started health-heartbeat.service - Demo Heartbeat Service for Linux Fundamentals.
+Dec 11 15:18:07 fedora health-heartbeat.sh[14211]: heartbeat ok from fedora at2026-12-11T09:48:07Z

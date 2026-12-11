@@ -1,0 +1,20 @@
+=== Linux System & Log Audit ===
+Host: fedora
+Date: 2026-12-11 15:21:00 IST
+Log File: sample_app.log
+Total Entries: 7 | Errors: 3 | Warnings: 2
+
+--- Error Lines ---
+2026-12-11 10:03:10 ERROR [payment] user=bob ip=192.168.1.24 status=500 msg="gateway timeout"
+2026-12-11 10:04:01 ERROR [payment] user=carol ip=192.168.1.24 status=502 msg="bad gateway"
+2026-12-11 10:06:33 ERROR [auth] user=eve ip=192.168.1.99 status=401 msg="invalid token"
+
+--- IP Hit Counts ---
+      2 192.168.1.24
+      1 192.168.1.99
+      1 192.168.1.15
+      1 192.168.1.10
+
+--- Resource Snapshot ---
+Root Filesystem: 20% used (47G/242G)
+Memory: 3.3Gi available of 7.4Gi
